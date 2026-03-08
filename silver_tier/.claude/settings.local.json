@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(ollama serve:*)",
+      "Bash(where ollama:*)",
+      "Bash(\"/c/Users/a/AppData/Local/Programs/Ollama/ollama.exe\" serve:*)",
+      "Bash(curl:*)",
+      "Bash(\"/c/Users/a/AppData/Local/Programs/Ollama/ollama.exe\" pull:*)",
+      "Bash(chmod +x:*)",
+      "Bash(ollama list:*)",
+      "Bash(echo:*)",
+      "Bash(\"memory/Inbox/test_windows_path_fix.md\":*)",
+      "Bash(printf:*)",
+      "Bash(python:*)",
+      "Bash(mv:*)",
+      "Bash(SILVER_WATCHERS_IMPLEMENTATION.md:*)",
+      "Bash(cp:*)"
+    ]
+  }
+}

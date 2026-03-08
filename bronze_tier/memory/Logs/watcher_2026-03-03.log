@@ -1,0 +1,116 @@
+[2026-03-03 06:47:50] 📥 [Inbox] New file detected: sales.md
+[2026-03-03 06:47:50] 🧠 [Inbox] Processing: sales.md
+[2026-03-03 06:47:50] ✅ [Inbox] Successfully processed: sales.md
+[2026-03-03 06:47:50] 📦 [Inbox] Action file created, copying source to Done: sales.md
+[2026-03-03 06:47:50] ⚠️ [Inbox] Source file does not exist - skipping all operations
+[2026-03-03 06:47:50]    Missing: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales.md
+[2026-03-03 07:03:11] 📥 [Inbox] New file detected: sales2.md
+[2026-03-03 07:03:11] 🧠 [Inbox] Processing: sales2.md
+[2026-03-03 07:03:11] ✅ [Inbox] Successfully processed: sales2.md
+[2026-03-03 07:03:11] 📦 [Inbox] Action file created, copying source to Done: sales2.md
+[2026-03-03 07:03:11] ⚠️ [Inbox] Source file is empty - skipping copy
+[2026-03-03 07:03:11]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales2.md
+[2026-03-03 07:05:26] 📥 [Inbox] New file detected: sales_branding_post.md
+[2026-03-03 07:05:26] 🧠 [Inbox] Processing: sales_branding_post.md
+[2026-03-03 07:05:26] ✅ [Inbox] Successfully processed: sales_branding_post.md
+[2026-03-03 07:05:26] 📦 [Inbox] Action file created, copying source to Done: sales_branding_post.md
+[2026-03-03 07:05:26] ⚠️ [Inbox] Source file is empty - skipping copy
+[2026-03-03 07:05:26]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales_branding_post.md
+[2026-03-03 07:11:31] 📥 [Inbox] New file detected: sales_branding_post.md
+[2026-03-03 07:11:36] ⚠️ [Inbox] File has no content after 5s - skipping
+[2026-03-03 07:15:06] 📥 [Inbox] New file detected: test_windows_path_fix.md
+[2026-03-03 07:15:06] ✅ [Inbox] File has content (641 bytes)
+[2026-03-03 07:15:06] 🧠 [Inbox] Processing: test_windows_path_fix.md
+[2026-03-03 07:15:06] ✅ [Inbox] Successfully processed: test_windows_path_fix.md
+[2026-03-03 07:15:06] 📦 [Inbox] Action file created, copying source to Done: test_windows_path_fix.md
+[2026-03-03 07:15:06] 📦 [Inbox] Preparing copy-to-Done operation:
+[2026-03-03 07:15:06]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\test_windows_path_fix.md
+[2026-03-03 07:15:06]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\test_windows_path_fix_20260303_071506.md
+[2026-03-03 07:15:06] ⏳ [Inbox] Pausing 2s after action file created...
+[2026-03-03 07:15:08] 📋 [Inbox] Step 1: Copying file to Done...
+[2026-03-03 07:15:08] ✅ [Inbox] Copy successful: test_windows_path_fix_20260303_071506.md
+[2026-03-03 07:15:08] ✅ [Inbox] Copy verified: 641 bytes
+[2026-03-03 07:15:08] 🗑️  [Inbox] Step 2: Removing original file...
+[2026-03-03 07:15:08] ✅ [Inbox] Original removed: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\test_windows_path_fix.md
+[2026-03-03 07:15:47] 📥 [Inbox] New file detected: test_windows_fix.md
+[2026-03-03 07:15:47] ✅ [Inbox] File has content (299 bytes)
+[2026-03-03 07:15:47] 🧠 [Inbox] Processing: test_windows_fix.md
+[2026-03-03 07:15:47] ✅ [Inbox] Successfully processed: test_windows_fix.md
+[2026-03-03 07:15:47] 📦 [Inbox] Action file created, copying source to Done: test_windows_fix.md
+[2026-03-03 07:15:47] 📦 [Inbox] Preparing copy-to-Done operation:
+[2026-03-03 07:15:47]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\test_windows_fix.md
+[2026-03-03 07:15:47]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\test_windows_fix_20260303_071547.md
+[2026-03-03 07:15:47] ⏳ [Inbox] Pausing 2s after action file created...
+[2026-03-03 07:15:49] 📋 [Inbox] Step 1: Copying file to Done...
+[2026-03-03 07:15:49] ✅ [Inbox] Copy successful: test_windows_fix_20260303_071547.md
+[2026-03-03 07:15:49] ✅ [Inbox] Copy verified: 299 bytes
+[2026-03-03 07:15:49] 🗑️  [Inbox] Step 2: Removing original file...
+[2026-03-03 07:15:49] ✅ [Inbox] Original removed: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\test_windows_fix.md
+[2026-03-03 07:17:18] 📥 [Inbox] New file detected: sales_branding_post.md
+[2026-03-03 07:17:23] ⚠️ [Inbox] File has no content after 5s - skipping
+[2026-03-03 07:21:37] 📥 [Inbox] New file detected: sales_branding_post.md
+[2026-03-03 07:21:37] 📄 [Inbox] File: sales_branding_post.md (0 bytes)
+[2026-03-03 07:21:37] 🧠 [Inbox] Processing: sales_branding_post.md
+[2026-03-03 07:21:38] ✅ [Inbox] Successfully processed: sales_branding_post.md
+[2026-03-03 07:21:38] 📦 [Inbox] Action file created, copying source to Done: sales_branding_post.md
+[2026-03-03 07:21:38] ⚠️ [Inbox] Source file is empty - skipping copy
+[2026-03-03 07:21:38]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales_branding_post.md
+[2026-03-03 07:23:54] 📥 [Inbox] New file detected: final_test.md
+[2026-03-03 07:23:54] 📄 [Inbox] File: final_test.md (436 bytes)
+[2026-03-03 07:23:54] 🧠 [Inbox] Processing: final_test.md
+[2026-03-03 07:23:54] ✅ [Inbox] Successfully processed: final_test.md
+[2026-03-03 07:23:54] 📦 [Inbox] Action file created, copying source to Done: final_test.md
+[2026-03-03 07:23:54] 📦 [Inbox] Preparing copy-to-Done operation:
+[2026-03-03 07:23:54]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\final_test.md
+[2026-03-03 07:23:54]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\final_test_20260303_072354.md
+[2026-03-03 07:23:54] ⏳ [Inbox] Pausing 2s after action file created...
+[2026-03-03 07:23:56] 📋 [Inbox] Step 1: Copying file to Done...
+[2026-03-03 07:23:56] ✅ [Inbox] Copy successful: final_test_20260303_072354.md
+[2026-03-03 07:23:56] ✅ [Inbox] Copy verified: 436 bytes
+[2026-03-03 07:23:56] 🗑️  [Inbox] Step 2: Removing original file...
+[2026-03-03 07:23:56] ✅ [Inbox] Original removed: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\final_test.md
+[2026-03-03 07:25:45] 📥 [Inbox] New file detected: sales_branding_post.md
+[2026-03-03 07:25:45] 📄 [Inbox] File: sales_branding_post.md (0 bytes)
+[2026-03-03 07:25:45] 🧠 [Inbox] Processing: sales_branding_post.md
+[2026-03-03 07:25:45] ✅ [Inbox] Successfully processed: sales_branding_post.md
+[2026-03-03 07:25:45] 📦 [Inbox] Action file created, copying source to Done: sales_branding_post.md
+[2026-03-03 07:25:45] 📄 [Inbox] Source file size: 0 bytes
+[2026-03-03 07:25:45] 📦 [Inbox] Preparing copy-to-Done operation:
+[2026-03-03 07:25:45]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales_branding_post.md
+[2026-03-03 07:25:45]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\sales_branding_post_20260303_072545.md
+[2026-03-03 07:25:45] ⏳ [Inbox] Pausing 2s after action file created...
+[2026-03-03 07:25:47] 📋 [Inbox] Step 1: Copying file to Done...
+[2026-03-03 07:25:47] ✅ [Inbox] Copy successful: sales_branding_post_20260303_072545.md
+[2026-03-03 07:25:47] ✅ [Inbox] Copy completed: source=0 bytes, dest=0 bytes
+[2026-03-03 07:25:47] 🗑️  [Inbox] Step 2: Removing original file...
+[2026-03-03 07:25:47] ✅ [Inbox] Original removed: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales_branding_post.md
+[2026-03-03 07:27:24] 📥 [Inbox] New file detected: test_manual_copy.md
+[2026-03-03 07:27:24] 📄 [Inbox] File: test_manual_copy.md (334 bytes)
+[2026-03-03 07:27:24] 🧠 [Inbox] Processing: test_manual_copy.md
+[2026-03-03 07:27:25] ✅ [Inbox] Successfully processed: test_manual_copy.md
+[2026-03-03 07:27:25] 📦 [Inbox] Action file created, copying source to Done: test_manual_copy.md
+[2026-03-03 07:27:25] 📄 [Inbox] Source file size: 334 bytes
+[2026-03-03 07:27:25] 📦 [Inbox] Preparing copy-to-Done operation:
+[2026-03-03 07:27:25]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\test_manual_copy.md
+[2026-03-03 07:27:25]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\test_manual_copy_20260303_072725.md
+[2026-03-03 07:27:25] ⏳ [Inbox] Pausing 2s after action file created...
+[2026-03-03 07:27:27] 📋 [Inbox] Step 1: Copying file to Done...
+[2026-03-03 07:27:27] ✅ [Inbox] Copy successful: test_manual_copy_20260303_072725.md
+[2026-03-03 07:27:27] ✅ [Inbox] Copy completed: source=334 bytes, dest=334 bytes
+[2026-03-03 07:27:27] 🗑️  [Inbox] Step 2: Removing original file...
+[2026-03-03 07:27:27] ✅ [Inbox] Original removed: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\test_manual_copy.md
+[2026-03-03 07:30:02] 📥 [Inbox] New file detected: sales.md
+[2026-03-03 07:30:03] 📄 [Inbox] File: sales.md (0 bytes)
+[2026-03-03 07:30:03] 🧠 [Inbox] Processing: sales.md
+[2026-03-03 07:30:03] ✅ [Inbox] Successfully processed: sales.md
+[2026-03-03 07:30:03] 📦 [Inbox] Action file created, copying source to Done: sales.md
+[2026-03-03 07:30:03] 📄 [Inbox] Source file size: 0 bytes
+[2026-03-03 07:30:03] 📦 [Inbox] Preparing copy-to-Done operation:
+[2026-03-03 07:30:03]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales.md
+[2026-03-03 07:30:03]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\sales_20260303_073003.md
+[2026-03-03 07:30:03] ⏳ [Inbox] Pausing 3s after action file created...
+[2026-03-03 07:30:06] 📋 [Inbox] Step 1: Copying file to Done...
+[2026-03-03 07:30:06] ✅ [Inbox] Copy successful: sales_20260303_073003.md (467 bytes)
+[2026-03-03 07:30:06] ✅ [Inbox] Copy completed: source=0 bytes, dest=467 bytes
+[2026-03-03 07:30:06] 🗑️  [Inbox] Step 2: Removing original file...
+[2026-03-03 07:30:06] ✅ [Inbox] Original removed: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\sales.md

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(test:*)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(ollama list:*)",
+      "Bash(wc:*)",
+      "Bash(memory/Needs_Action/manual_test.md:*)",
+      "Bash(memory/Needs_Action/final_test.md:*)",
+      "Bash(unzip:*)",
+      "Bash(python3:*)",
+      "Bash(cat:*)",
+      "Bash(mkdir:*)"
+    ]
+  }
+}

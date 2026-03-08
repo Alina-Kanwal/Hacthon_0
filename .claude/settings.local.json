@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir memoryInbox:*)",
+      "Bash(dir memoryNeeds_Action:*)",
+      "Bash(python:*)",
+      "Bash(cat:*)",
+      "Bash(mkdir:*)",
+      "Bash(ls:*)",
+      "Bash(__NEW_LINE_5a217ac35c898056__ echo:*)",
+      "Bash(dir C:\\\\Users\\\\a\\\\Desktop\\\\quarter_4\\\\hackthon_zero_final\\\\bronze_tier\\\\memory\\\\Needs_Action:*)",
+      "Bash(__NEW_LINE_037c9aadbc68ef67__:*)",
+      "Bash(__NEW_LINE_5db9d4886a7c46ac__:*)",
+      "Bash(__NEW_LINE_22cfa916c0501e29__ echo:*)",
+      "Bash(__NEW_LINE_acc02e1bae4ff4a2__ echo:*)"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[2026-02-27 12:57:15] 📥 New file detected: memory\Inbox\hi.md
+[2026-02-27 12:57:17] 🧠 Triggering brain.py for: memory\Inbox\hi.md
+[2026-02-27 12:58:33] ❌ Error processing memory\Inbox\hi.md (exit code: 1)
+[2026-02-27 12:59:14] 📥 New file detected: memory\Inbox\hiii.md
+[2026-02-27 12:59:16] 🧠 Triggering brain.py for: memory\Inbox\hiii.md
+[2026-02-27 12:59:31] ❌ Error processing memory\Inbox\hiii.md (exit code: 1)
+[2026-02-27 13:03:39] 📥 New file detected: memory\Inbox\hi.md
+[2026-02-27 13:03:41] 🧠 Triggering brain.py for: memory\Inbox\hi.md
+[2026-02-27 13:05:55] 📥 New file detected: memory\Inbox\test.md
+[2026-02-27 13:05:57] 🧠 Triggering brain.py for: memory\Inbox\test.md
+[2026-02-27 13:07:57] ⏱️ Timeout processing: memory\Inbox\test.md
+[2026-02-27 13:11:59] 📥 New file detected: memory\Inbox\hi.md
+[2026-02-27 13:12:01] 🧠 Triggering brain.py for: memory\Inbox\hi.md
+[2026-02-27 13:14:01] ⏱️ Timeout processing: memory\Inbox\hi.md
+[2026-02-27 13:19:30] 📥 New file detected: memory\Inbox\you.md
+[2026-02-27 13:19:32] 🧠 Triggering brain.py for: memory\Inbox\you.md
+[2026-02-27 13:21:32] ⏱️ Timeout processing: memory\Inbox\you.md
+[2026-02-27 13:26:31] 📥 New file detected: memory\Inbox\test.md
+[2026-02-27 13:26:33] 🧠 Triggering brain.py for: memory\Inbox\test.md
+[2026-02-27 13:28:33] ⏱️ Timeout processing: memory\Inbox\test.md

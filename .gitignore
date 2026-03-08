@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Digital FTE specific
+memory/Done/
+memory/Logs/*.log
+memory/analytics.json.bak
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ollama
+.ollama/
+
+# Environment variables (security)
+.env
+.env.local

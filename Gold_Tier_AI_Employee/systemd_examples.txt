@@ -1,0 +1,372 @@
+# Gold Tier Digital FTE - Systemd Service Examples
+#
+# Installation:
+# 1. Copy service files to /etc/systemd/system/
+# 2. Reload systemd: sudo systemctl daemon-reload
+# 3. Enable services: sudo systemctl enable digital-fte.service
+# 4. Start services: sudo systemctl start digital-fte.service
+# 5. Check status: sudo systemctl status digital-fte.service
+#
+# Replace paths and usernames with your actual values
+
+# ===================================================================
+# SERVICE 1: Ollama Server
+# ===================================================================
+
+# File: /etc/systemd/system/ollama.service
+
+[Unit]
+Description=Ollama Local LLM Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username
+ExecStart=/usr/local/bin/ollama serve
+ExecStop=/usr/bin/pkill -9 ollama
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ollama
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/home/your-username/.ollama
+
+# Resource limits
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
+
+# ===================================================================
+# SERVICE 2: Digital FTE Main Orchestrator
+# ===================================================================
+
+# File: /etc/systemd/system/digital-fte.service
+
+[Unit]
+Description=Digital FTE Gold Tier - Autonomous AI Employee
+After=network.target ollama.service
+Requires=ollama.service
+
+[Service]
+Type=simple
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username/Gold_Tier_AI_Employee
+Environment="PATH=/home/your-username/Gold_Tier_AI_Employee/venv/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/home/your-username/Gold_Tier_AI_Employee/venv/bin/python orchestrator/main_orchestrator.py
+ExecStop=/usr/bin/pkill -f main_orchestrator.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=digital-fte
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/home/your-username/Gold_Tier_AI_Employee/memory
+ReadWritePaths=/home/your-username/Gold_Tier_AI_Employee/.orchestrator_state
+
+# Resource limits
+LimitNOFILE=65536
+MemoryMax=2G
+
+# Logging
+LogLevel=info
+
+[Install]
+WantedBy=multi-user.target
+
+# ===================================================================
+# SERVICE 3: Watchdog Gold
+# ===================================================================
+
+# File: /etc/systemd/system/digital-fte-watchdog.service
+
+[Unit]
+Description=Digital FTE Watchdog - System Health Monitor
+After=network.target digital-fte.service
+Requires=digital-fte.service
+
+[Service]
+Type=simple
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username/Gold_Tier_AI_Employee
+Environment="PATH=/home/your-username/Gold_Tier_AI_Employee/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/your-username/Gold_Tier_AI_Employee/venv/bin/python watchdog_gold.py --interval 300
+Restart=always
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=digital-fte-watchdog
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/home/your-username/Gold_Tier_AI_Employee/memory
+
+[Install]
+WantedBy=multi-user.target
+
+# ===================================================================
+# SERVICE 4: Approval Handler
+# ===================================================================
+
+# File: /etc/systemd/system/digital-fte-approval.service
+
+[Unit]
+Description=Digital FTE Approval Handler - HITL Workflow
+After=network.target digital-fte.service
+Requires=digital-fte.service
+
+[Service]
+Type=simple
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username/Gold_Tier_AI_Employee
+Environment="PATH=/home/your-username/Gold_Tier_AI_Employee/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/your-username/Gold_Tier_AI_Employee/venv/bin/python approval_handler.py --watch
+Restart=always
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=digital-fte-approval
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/home/your-username/Gold_Tier_AI_Employee/memory
+
+[Install]
+WantedBy=multi-user.target
+
+# ===================================================================
+# TIMER 1: Weekly Briefing (Audit Orchestrator)
+# ===================================================================
+
+# File: /etc/systemd/system/digital-fte-briefing.timer
+
+[Unit]
+Description=Digital FTE Weekly CEO Briefing
+Requires=digital-fte-briefing.service
+
+[Timer]
+OnCalendar=Sun 23:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+
+# File: /etc/systemd/system/digital-fte-briefing.service
+
+[Unit]
+Description=Digital FTE Weekly Briefing Generator
+
+[Service]
+Type=oneshot
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username/Gold_Tier_AI_Employee
+Environment="PATH=/home/your-username/Gold_Tier_AI_Employee/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/your-username/Gold_Tier_AI_Employee/venv/bin/python audit_orchestrator.py
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=digital-fte-briefing
+
+# ===================================================================
+# TIMER 2: Daily Rate Limit Reset
+# ===================================================================
+
+# File: /etc/systemd/system/digital-fte-rate-reset.timer
+
+[Unit]
+Description=Digital FTE Daily Rate Limit Reset
+Requires=digital-fte-rate-reset.service
+
+[Timer]
+OnCalendar=00:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+
+# File: /etc/systemd/system/digital-fte-rate-reset.service
+
+[Unit]
+Description=Digital FTE Rate Limit Reset
+
+[Service]
+Type=oneshot
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username/Gold_Tier_AI_Employee
+ExecStart=/usr/bin/rm -f memory/Logs/daily_counts.json
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=digital-fte-rate-reset
+
+# ===================================================================
+# TIMER 3: Hourly Dashboard Update
+# ===================================================================
+
+# File: /etc/systemd/system/digital-fte-dashboard.timer
+
+[Unit]
+Description=Digital FTE Hourly Dashboard Update
+Requires=digital-fte-dashboard.service
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+
+# File: /etc/systemd/system/digital-fte-dashboard.service
+
+[Unit]
+Description=Digital FTE Dashboard Updater
+
+[Service]
+Type=oneshot
+User=your-username
+Group=your-username
+WorkingDirectory=/home/your-username/Gold_Tier_AI_Employee
+Environment="PATH=/home/your-username/Gold_Tier_AI_Employee/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/your-username/Gold_Tier_AI_Employee/venv/bin/python update_dashboard.py --once
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=digital-fte-dashboard
+
+# ===================================================================
+# SYSTEMD COMMANDS REFERENCE
+# ===================================================================
+
+# Installation steps:
+# 1. Copy service files to /etc/systemd/system/
+#    sudo cp ollama.service /etc/systemd/system/
+#    sudo cp digital-fte.service /etc/systemd/system/
+#    sudo cp digital-fte-watchdog.service /etc/systemd/system/
+#    sudo cp digital-fte-approval.service /etc/systemd/system/
+#
+# 2. Copy timer files to /etc/systemd/system/
+#    sudo cp digital-fte-*.timer /etc/systemd/system/
+#    sudo cp digital-fte-*.service /etc/systemd/system/
+#
+# 3. Reload systemd
+#    sudo systemctl daemon-reload
+#
+# 4. Enable services (start on boot)
+#    sudo systemctl enable ollama.service
+#    sudo systemctl enable digital-fte.service
+#    sudo systemctl enable digital-fte-watchdog.service
+#    sudo systemctl enable digital-fte-approval.service
+#
+# 5. Enable timers
+#    sudo systemctl enable digital-fte-briefing.timer
+#    sudo systemctl enable digital-fte-rate-reset.timer
+#    sudo systemctl enable digital-fte-dashboard.timer
+#
+# 6. Start services now
+#    sudo systemctl start ollama.service
+#    sudo systemctl start digital-fte.service
+#    sudo systemctl start digital-fte-watchdog.service
+#    sudo systemctl start digital-fte-approval.service
+#
+# 7. Start timers now
+#    sudo systemctl start digital-fte-briefing.timer
+#    sudo systemctl start digital-fte-rate-reset.timer
+#    sudo systemctl start digital-fte-dashboard.timer
+#
+# 8. Check status
+#    sudo systemctl status ollama.service
+#    sudo systemctl status digital-fte.service
+#    sudo systemctl status digital-fte-watchdog.service
+#    sudo systemctl status digital-fte-approval.service
+#    sudo systemctl list-timers
+#
+# 9. View logs
+#    sudo journalctl -u digital-fte.service -f
+#    sudo journalctl -u ollama.service -f
+#    sudo journalctl -u digital-fte-watchdog.service -f
+#
+# 10. Stop services
+#     sudo systemctl stop digital-fte.service
+#     sudo systemctl stop ollama.service
+#
+# 11. Restart services
+#     sudo systemctl restart digital-fte.service
+#
+# 12. Disable services (don't start on boot)
+#     sudo systemctl disable digital-fte.service
+
+# ===================================================================
+# TROUBLESHOOTING
+# ===================================================================
+
+# Check if service is running:
+# sudo systemctl is-active digital-fte.service
+
+# Check if service is enabled (start on boot):
+# sudo systemctl is-enabled digital-fte.service
+
+# View service logs:
+# sudo journalctl -u digital-fte.service -n 50
+
+# Follow service logs in real-time:
+# sudo journalctl -u digital-fte.service -f
+
+# View all service logs since boot:
+# sudo journalctl -b -u digital-fte.service
+
+# Check service configuration:
+# sudo systemctl show digital-fte.service
+
+# Test service configuration:
+# sudo systemd-analyze verify digital-fte.service
+
+# View failed services:
+# sudo systemctl --failed
+
+# Reset failed service:
+# sudo systemctl reset-failed digital-fte.service
+
+# Reload systemd after config changes:
+# sudo systemctl daemon-reload
+
+# ===================================================================
+# ONCALENDAR SYNTAX REFERENCE
+# ===================================================================
+
+# OnCalendar=format examples:
+# OnCalendar=Sun 23:00:00        - Every Sunday at 11 PM
+# OnCalendar=00:00:00            - Daily at midnight
+# OnCalendar=hourly              - Every hour
+# OnCalendar=daily               - Every day at midnight
+# OnCalendar=weekly              - Every week at midnight
+# OnCalendar=monthly             - Every month at midnight
+# OnCalendar=*-*-* 00/2:00:00    - Every 2 hours
+# OnCalendar=Mon..Fri 09:00      - Monday to Friday at 9 AM
+# OnCalendar=2026-03-05 10:00:00 - Specific date/time
+
+# ===================================================================
+# END OF SYSTEMD EXAMPLES
+# ===================================================================

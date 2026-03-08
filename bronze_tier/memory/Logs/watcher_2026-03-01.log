@@ -1,0 +1,63 @@
+[2026-03-01 07:06:07] 📥 [WhatsApp] New file detected: meeting2.md
+[2026-03-01 07:06:14] 🧠 [WhatsApp] Triggering brain.py for: meeting2.md
+[2026-03-01 07:06:14] ✅ [WhatsApp] Successfully processed: meeting2.md
+[2026-03-01 07:06:17] ✏️ [WhatsApp] File modified: meeting2.md
+[2026-03-01 07:06:24] 🧠 [WhatsApp] Triggering brain.py for: meeting2.md
+[2026-03-01 07:06:24] ✅ [WhatsApp] Successfully processed: meeting2.md
+[2026-03-01 07:06:24] ✏️ [WhatsApp] File modified: meeting2.md
+[2026-03-01 07:06:31] 🧠 [WhatsApp] Triggering brain.py for: meeting2.md
+[2026-03-01 07:06:32] ✅ [WhatsApp] Successfully processed: meeting2.md
+[2026-03-01 07:06:32] ✏️ [WhatsApp] File modified: meeting2.md
+[2026-03-01 07:06:39] ⚠️ File disappeared before processing: memory\WhatsApp_Inbox\meeting2.md
+[2026-03-01 07:21:32] ✏️ [WhatsApp] File modified: complex_whatsapp.md
+[2026-03-01 07:21:39] 🧠 [WhatsApp] Triggering brain.py for: complex_whatsapp.md
+[2026-03-01 07:21:40] ✅ [WhatsApp] Successfully processed: complex_whatsapp.md
+[2026-03-01 07:25:51] 📥 [WhatsApp] New file detected: meeting_2.md
+[2026-03-01 07:25:58] 🧠 [WhatsApp] Triggering brain.py for: meeting_2.md
+[2026-03-01 07:25:58] ✅ [WhatsApp] Successfully processed: meeting_2.md
+[2026-03-01 07:25:59] ✏️ [WhatsApp] File modified: meeting_2.md
+[2026-03-01 07:26:06] 🧠 [WhatsApp] Triggering brain.py for: meeting_2.md
+[2026-03-01 07:26:06] ✅ [WhatsApp] Successfully processed: meeting_2.md
+[2026-03-01 07:26:06] ✏️ [WhatsApp] File modified: meeting_2.md
+[2026-03-01 07:26:13] ⚠️ File disappeared before processing: memory\WhatsApp_Inbox\meeting_2.md
+[2026-03-01 07:35:10] 📥 [WhatsApp] New file detected: hi.md
+[2026-03-01 07:35:10] 🧠 [WhatsApp] Processing: hi.md
+[2026-03-01 07:35:10] ✅ [WhatsApp] Successfully processed: hi.md
+[2026-03-01 07:35:10] 📦 [WhatsApp] Moving to Done: hi.md
+[2026-03-01 07:42:54] 📥 [WhatsApp] New file detected: meetingone.md
+[2026-03-01 07:42:54] 🧠 [WhatsApp] Processing: meetingone.md
+[2026-03-01 07:42:54] ✅ [WhatsApp] Successfully processed: meetingone.md
+[2026-03-01 07:42:54] 📦 [WhatsApp] Action file created, moving source to Done: meetingone.md
+[2026-03-01 07:42:54] ⚠️ [WhatsApp] Source file not found, skipping move: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\WhatsApp_Inbox\meetingone.md
+[2026-03-01 07:52:12] 📥 [WhatsApp] New file detected: you.md
+[2026-03-01 07:52:12] 🧠 [WhatsApp] Processing: you.md
+[2026-03-01 07:52:12] ✅ [WhatsApp] Successfully processed: you.md
+[2026-03-01 07:52:12] 📦 [WhatsApp] Action file created, moving source to Done: you.md
+[2026-03-01 07:52:12] 📦 [WhatsApp] Preparing to move file:
+[2026-03-01 07:52:12]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\WhatsApp_Inbox\you.md
+[2026-03-01 07:52:12]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\you_20260301_075212.md
+[2026-03-01 07:52:12] ⏳ [WhatsApp] Pausing 1s before move check...
+[2026-03-01 07:52:13] ⚠️ [WhatsApp] File moved/deleted by another process - skipping
+[2026-03-01 07:52:13]    Missing file: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\WhatsApp_Inbox\you.md
+[2026-03-01 08:23:53] 📥 [WhatsApp] New file detected: test.md
+[2026-03-01 08:23:53] 🧠 [WhatsApp] Processing: test.md
+[2026-03-01 08:23:54] ✅ [WhatsApp] Successfully processed: test.md
+[2026-03-01 08:23:54] 📦 [WhatsApp] Action file created, moving source to Done: test.md
+[2026-03-01 08:23:54] 📦 [WhatsApp] Preparing to move file:
+[2026-03-01 08:23:54]    Source: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\WhatsApp_Inbox\test.md
+[2026-03-01 08:23:54]    Dest:   C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Done\test_20260301_082354.md
+[2026-03-01 08:23:54] ⏳ [WhatsApp] Pausing 1s before move check...
+[2026-03-01 08:23:55] ⚠️ [WhatsApp] File moved/deleted by another process - skipping
+[2026-03-01 08:23:55]    Missing file: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\WhatsApp_Inbox\test.md
+[2026-03-01 08:35:22] 📥 [WhatsApp] New file detected: test.md
+[2026-03-01 08:35:22] 🧠 [WhatsApp] Processing: test.md
+[2026-03-01 08:35:23] ✅ [WhatsApp] Successfully processed: test.md
+[2026-03-01 08:35:23] 📦 [WhatsApp] Action file created, copying source to Done: test.md
+[2026-03-01 08:35:23] ⚠️ [WhatsApp] Source file does not exist - skipping all operations
+[2026-03-01 08:35:23]    Missing: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\WhatsApp_Inbox\test.md
+[2026-03-01 08:50:58] 📥 [Inbox] New file detected: urgent_meeting.md
+[2026-03-01 08:50:58] 🧠 [Inbox] Processing: urgent_meeting.md
+[2026-03-01 08:50:58] ✅ [Inbox] Successfully processed: urgent_meeting.md
+[2026-03-01 08:50:58] 📦 [Inbox] Action file created, copying source to Done: urgent_meeting.md
+[2026-03-01 08:50:58] ⚠️ [Inbox] Source file does not exist - skipping all operations
+[2026-03-01 08:50:58]    Missing: C:\Users\a\Desktop\quarter_4\hackthon_zero_final\bronze_tier\memory\Inbox\urgent_meeting.md

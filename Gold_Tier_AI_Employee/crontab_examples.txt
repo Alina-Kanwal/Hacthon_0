@@ -1,0 +1,142 @@
+# Gold Tier Digital FTE - Cron Job Examples
+#
+# Add these lines to your crontab with: crontab -e
+#
+# Replace paths with your actual installation path
+# Default: /home/your-username/Gold_Tier_AI_Employee
+
+# ===================================================================
+# ENVIRONMENT SETUP
+# ===================================================================
+# Set PATH (adjust if using different Python location)
+PATH=/home/your-username/Gold_Tier_AI_Employee/venv/bin:/usr/local/bin:/usr/bin:/bin
+
+# Set working directory
+CD_TO=/home/your-username/Gold_Tier_AI_Employee
+
+# ===================================================================
+# MAIN ORCHESTRATOR - Run Continuously
+# ===================================================================
+# Check every minute if orchestrator is running, restart if not
+* * * * * cd $CD_TO && source venv/bin/activate && python orchestrator/main_orchestrator.py --once >> orchestrator_cron.log 2>&1
+
+# Alternative: Run continuously (use with --watch flag in one cron job, then manage restarts)
+# @reboot cd $CD_TO && source venv/bin/activate && python orchestrator/main_orchestrator.py >> orchestrator.log 2>&1
+
+# ===================================================================
+# WATCHDOG - System Health Monitoring
+# ===================================================================
+# Run every 5 minutes
+*/5 * * * * cd $CD_TO && source venv/bin/activate && python watchdog_gold.py --once >> watchdog_cron.log 2>&1
+
+# ===================================================================
+# APPROVAL HANDLER - Monitor Approvals
+# ===================================================================
+# Run every 30 seconds (using shell loop in cron)
+# Note: Cron minimum interval is 1 minute, so use:
+* * * * * cd $CD_TO && source venv/bin/activate && for i in {1..2}; do python approval_handler.py --once >> approval_cron.log 2>&1; sleep 30; done
+
+# Alternative: Run continuously (recommended)
+@reboot cd $CD_TO && source venv/bin/activate && python approval_handler.py --watch >> approval_handler.log 2>&1 &
+
+# ===================================================================
+# AUDIT ORCHESTRATOR - Weekly CEO Briefing
+# ===================================================================
+# Run every Sunday at 23:00 (11 PM)
+0 23 * * 0 cd $CD_TO && source venv/bin/activate && python audit_orchestrator.py >> audit_cron.log 2>&1
+
+# ===================================================================
+# RATE LIMITER RESET - Daily Midnight
+# ===================================================================
+# Reset rate limits every day at 00:00
+0 0 * * * cd $CD_TO && rm -f memory/Logs/daily_counts.json && echo "Rate limits reset at $(date)" >> rate_reset.log 2>&1
+
+# ===================================================================
+# DASHBOARD UPDATE - Hourly
+# ===================================================================
+# Update dashboard every hour
+0 * * * * cd $CD_TO && source venv/bin/activate && python update_dashboard.py --once >> dashboard_cron.log 2>&1
+
+# ===================================================================
+# BACKUP TASKS
+# ===================================================================
+# Daily Vault Backup - 02:00
+0 2 * * * rsync -av ~/Gold_Tier_AI_Employee/memory/Vault/ /mnt/backup/vault/$(date +\%Y\%m\%d)/ >> backup.log 2>&1
+
+# Weekly Full Backup - Sunday 03:00
+0 3 * * 0 cd ~/Gold_Tier_AI_Employee && ./scripts/backup.sh >> backup_weekly.log 2>&1
+
+# Git Backup - Every 6 hours
+0 */6 * * * cd ~/Gold_Tier_AI_Employee && ./scripts/git_backup.sh >> git_backup.log 2>&1
+
+# ===================================================================
+# LOG ROTATION - Weekly
+# ===================================================================
+# Compress logs older than 7 days - Every Sunday at 04:00
+0 4 * * 0 find ~/Gold_Tier_AI_Employee/memory/Logs/ -name "*.json" -mtime +7 -gzip >> log_rotation.log 2>&1
+
+# ===================================================================
+# HEALTH CHECK - Every 15 minutes
+# ===================================================================
+*/15 * * * * cd $CD_TO && ./scripts/health_check.sh >> health_check.log 2>&1
+
+# ===================================================================
+# CLEANUP TASKS
+# ===================================================================
+# Clean old approval folders (older than 30 days) - Daily 05:00
+0 5 * * * find ~/Gold_Tier_AI_Employee/memory/Done/Approvals/ -type d -mtime +30 -exec rm -rf {} \; >> cleanup.log 2>&1
+
+# Clean old rejection folders (older than 30 days) - Daily 05:00
+0 5 * * * find ~/Gold_Tier_AI_Employee/memory/Done/Rejections/ -type d -mtime +30 -exec rm -rf {} \; >> cleanup.log 2>&1
+
+# Clean temporary files - Daily 06:00
+0 6 * * * find ~/Gold_Tier_AI_Employee/memory/ -name "*.tmp" -mtime +1 -delete >> cleanup.log 2>&1
+
+# ===================================================================
+# MONITORING ALERTS
+# ===================================================================
+# Check disk space every hour - alert if > 80% used
+0 * * * * df -h | grep -E "(Filesystem|/$)" && df / | awk '{if ($5+0 > 80) print "WARNING: Disk usage " $5}' >> disk_alert.log 2>&1
+
+# ===================================================================
+# CUSTOM SCHEDULES
+# ===================================================================
+# Add your custom scheduled tasks here
+
+# Example: Generate sales report every weekday at 09:00
+0 9 * * 1-5 cd $CD_TO && source venv/bin/activate && python scripts/generate_sales_report.py >> sales_report.log 2>&1
+
+# Example: Check email every 5 minutes
+*/5 * * * * cd $CD_TO && source venv/bin/activate && python watchers/email_watcher.py >> email_watcher.log 2>&1
+
+# ===================================================================
+# CRON TROUBLESHOOTING
+# ===================================================================
+# To view cron jobs: crontab -l
+# To edit cron jobs: crontab -e
+# To view cron logs: grep CRON /var/log/syslog (Linux) or log show --predicate 'process == "cron"' (macOS)
+# To test cron job manually: Run the command line from terminal
+# To check cron is running: ps aux | grep cron
+
+# ===================================================================
+# CRON SYNTAX REFERENCE
+# ===================================================================
+# * * * * * command
+# │ │ │ │ │
+# │ │ │ │ └─── Day of week (0-7, 0 and 7 = Sunday)
+# │ │ │ └───── Month (1-12)
+# │ │ └─────── Day of month (1-31)
+# │ └───────── Hour (0-23)
+# └─────────── Minute (0-59)
+
+# Examples:
+# 0 * * * * - Every hour at minute 0
+# */15 * * * * - Every 15 minutes
+# 0 9 * * 1-5 - Monday to Friday at 9:00 AM
+# 0 0 * * 0 - Sunday at midnight
+# */10 * * * * - Every 10 minutes
+# 0 */2 * * * - Every 2 hours
+
+# ===================================================================
+# END OF CRON EXAMPLES
+# ===================================================================

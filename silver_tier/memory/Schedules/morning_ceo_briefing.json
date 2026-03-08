@@ -1,0 +1,15 @@
+{
+  "schedule_id": "morning_ceo_briefing",
+  "name": "Monday Morning CEO Briefing",
+  "description": "Generate weekly briefing for Monday morning CEO meeting",
+  "schedule_type": "daily",
+  "time": "09:00",
+  "enabled": true,
+  "task_type": "morning_ceo_briefing",
+  "parameters": {
+    "include_metrics": true,
+    "include_pending_items": true
+  },
+  "created": "2026-03-04",
+  "created_by": "Digital FTE"
+}

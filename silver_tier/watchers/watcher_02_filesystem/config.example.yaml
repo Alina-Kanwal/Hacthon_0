@@ -1,0 +1,29 @@
+# Filesystem Watcher Configuration
+# watcher-02-filesystem
+
+# Folder to watch for new files
+watch_path: memory/Watched_Folder
+
+# File patterns to match (wildcards supported)
+file_patterns:
+  - "*.md"
+  - "*.txt"
+  # Add more patterns as needed:
+  # - "*.pdf"
+  # - "*.csv"
+  # - "*.json"
+
+# Watch subdirectories recursively
+recursive: false
+
+# File patterns to exclude (temporary files, etc.)
+exclude_patterns:
+  - ".tmp"
+  - ".temp"
+  - "~"
+  - ".swp"
+  - ".lock"
+  - "._"
+
+# Move original file to Done after processing
+move_after: false

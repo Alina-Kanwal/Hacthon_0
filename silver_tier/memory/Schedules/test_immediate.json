@@ -1,0 +1,10 @@
+{
+  "schedule_id": "test_immediate",
+  "name": "Immediate Test",
+  "description": "Test scheduler - runs every 1 minute",
+  "schedule_type": "interval",
+  "interval_minutes": 1,
+  "enabled": true,
+  "task_type": "daily_vault_scan",
+  "parameters": {}
+}
